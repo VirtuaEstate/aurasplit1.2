@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "Come funziona",
+    "faq": "FAQ",
+    "account": "Il mio account",
+    "loginCta": "Accedi / Registrati"
+  },
+  "home": {
+    "heroTitle": "Prova fragranze di nicchia senza comprare il flacone intero.",
+    "heroSubtitle": "Partecipa a un gruppo d’acquisto: paghi solo i ml che ti servono.",
+    "heroSubclaim": "Decant certificati · Gruppi trasparenti · Prezzi convenienti",
+    "heroPrimaryCta": "Vedi i gruppi attivi",
+    "heroSecondaryCta": "Come funziona",
+    "filters": [
+      "I più convenienti",
+      "Quasi al completo",
+      "Ultime ore",
+      "Fragranze top",
+      "Nuovi gruppi"
+    ],
+    "seeAll": "Vedi tutti",
+    "sections": {
+      "lastHours": {
+        "title": "Ultime ore",
+        "subtitle": "Gruppi in chiusura, prenota i tuoi ml prima che il flacone si esaurisca."
+      },
+      "almostFull": {
+        "title": "Quasi completi",
+        "subtitle": "Gruppi vicini al 100%, manca poco alla chiusura."
+      },
+      "unisexBest": {
+        "title": "Unisex best seller",
+        "subtitle": "Fragranze condivise e versatili, amate da tutta la community."
+      },
+      "womenBest": {
+        "title": "Women’s best seller",
+        "subtitle": "Le fragranze femminili più richieste su AuraSplit."
+      },
+      "menBest": {
+        "title": "Men’s best seller",
+        "subtitle": "I maschili più scelti dagli utenti AuraSplit."
+      }
+    },
+    "groupsTitle": "Gruppi attivi",
+    "groupsSubtitle": "Prenota i tuoi ml nelle fragranze più richieste del momento.",
+    "liveBar": "💨 12 utenti hanno prenotato ml nell’ultima ora",
+    "trustTitle": "Perché puoi fidarti di AuraSplit",
+    "trustItems": {
+      "securePayment": "🔒 Pagamento sicuro: pre-autorizzazione, nessun addebito se il gruppo non si completa.",
+      "noRisk": "♻️ Gruppo non completo? La pre-autorizzazione decade automaticamente.",
+      "certifiedDecant": "📦 Decant certificato, imballo protettivo e spedizione tracciata."
+    },
+    "howItWorks": {
+      "title": "Come funziona AuraSplit",
+      "subtitle": "3 step semplici",
+      "steps": [
+        {
+          "title": "Scegli la fragranza",
+          "description": "Sfoglia i gruppi attivi e individua il profumo che vuoi provare o condividere."
+        },
+        {
+          "title": "Decidi quanti ml prenotare",
+          "description": "Seleziona la quantità che ti interessa: blocchiamo solo una pre-autorizzazione, paghi davvero solo se il gruppo si completa."
+        },
+        {
+          "title": "Decant & spedizione",
+          "description": "Quando il flacone è al completo, il profumo viene decantato, impacchettato e spedito a casa tua con tracciamento."
+        }
+      ]
+    },
+    "groups": {
+      "title": "Gruppi attivi in questo momento",
+      "subtitle": "Vedi una selezione di gruppi aperti. Nel catalogo trovi l'elenco completo.",
+      "loading": "Caricamento gruppi...",
+      "empty": "Nessun gruppo aperto al momento.",
+      "error": "Impossibile caricare i gruppi attivi.",
+      "from_price_label": "da {price} €/ml",
+      "completion_label": "Completamento",
+      "expires_label": "Scade",
+      "untitled": "Gruppo",
+
+      "section_closing_soon": "In chiusura",
+      "section_closing_soon_pill": "Scadenza < 48 ore",
+
+      "section_almost_full": "Quasi completi",
+      "section_almost_full_pill": "≥ 80% riempimento",
+
+      "section_fresh": "Altri gruppi aperti"
+    }
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati."
+  }
+}

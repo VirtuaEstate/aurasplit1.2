@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "account": "My account",
+    "loginCta": "Log in / Sign up"
+  },
+  "home": {
+    "heroTitle": "Try niche fragrances without buying the full bottle.",
+    "heroSubtitle": "Join a group buy and pay only for the ml you really want.",
+    "heroSubclaim": "Certified decants · Transparent groups · Fair prices",
+    "heroPrimaryCta": "View active groups",
+    "heroSecondaryCta": "How it works",
+    "filters": [
+      "Best value",
+      "Almost full",
+      "Last hours",
+      "Top fragrances",
+      "New groups"
+    ],
+    "groupsTitle": "Active groups",
+    "groupsSubtitle": "Reserve your ml in today’s most requested fragrances.",
+    "liveBar": "💨 12 users reserved ml in the last hour",
+    "trustTitle": "Why you can trust AuraSplit",
+    "trustItems": {
+      "securePayment": "🔒 Secure payment: pre-authorization only, no charge if the group fails.",
+      "noRisk": "♻️ Group not completed? The pre-authorization is released automatically.",
+      "certifiedDecant": "📦 Certified decants, protective packaging and tracked shipping."
+    },
+    "seeAll": "See all",
+    "sections": {
+      "lastHours": {
+        "title": "Last hours",
+        "subtitle": "Groups about to close, reserve your ml before they’re gone."
+      },
+      "almostFull": {
+        "title": "Almost full",
+        "subtitle": "Groups close to 100%, just a few ml left."
+      },
+      "unisexBest": {
+        "title": "Unisex best sellers",
+        "subtitle": "Shared, versatile scents loved by everyone."
+      },
+      "womenBest": {
+        "title": "Women’s best sellers",
+        "subtitle": "Our most requested feminine fragrances."
+      },
+      "menBest": {
+        "title": "Men’s best sellers",
+        "subtitle": "Top picks among masculine scents."
+      }
+    },
+    "howItWorks": {
+      "title": "How AuraSplit works",
+      "subtitle": "3 simple steps",
+      "steps": [
+        {
+          "title": "Pick your fragrance",
+          "description": "Browse active group buys and choose the perfume you want to try or split."
+        },
+        {
+          "title": "Choose your ml",
+          "description": "Select how many ml you want: we only block a pre-authorization, you’re charged only if the group is completed."
+        },
+        {
+          "title": "Decant & shipping",
+          "description": "Once the bottle is full, we decant, pack and ship your fragrance with tracking."
+        }
+      ]
+    },
+    "groups": {
+      "title": "Active groups",
+      "subtitle": "Vedi una selezione di gruppi aperti. Nel catalogo trovi l'elenco completo.",
+      "loading": "Loading groups...",
+      "empty": "No open groups.",
+      "error": "Impossibile caricare i gruppi attivi.",
+      "from_price_label": "from {price} €/ml",
+      "completion_label": "Completamento",
+      "expires_label": "Scade",
+      "untitled": "Gruppo",
+
+      "section_closing_soon": "In chiusura",
+      "section_closing_soon_pill": "Scadenza < 48 ore",
+
+      "section_almost_full": "Quasi completi",
+      "section_almost_full_pill": "≥ 80% riempimento",
+
+      "section_fresh": "Altri gruppi aperti"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
